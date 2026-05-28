@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
+import { Toaster } from "react-hot-toast";
 import Home from "./components/Home";
 import Main_layout from "./components/Main_layout";
 import About from "./components/About";
@@ -12,6 +13,7 @@ function App() {
 
   return (
     <BrowserRouter>
+      <Toaster position="top-right" />
       <Routes>
         <Route element={<ProtectedRoute> <Main_layout /></ProtectedRoute>}>
           <Route path="/home" element={<Home />} />
